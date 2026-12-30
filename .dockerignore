@@ -1,7 +1,6 @@
 .git
 docs
 nginx
-scripts
 site/package.json
 site/package-lock.json
 site/scripts/optimize-images.mjs
